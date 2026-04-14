@@ -1,0 +1,1 @@
+int compress_file(const char *in_file, const char *out_file);
